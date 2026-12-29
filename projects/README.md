@@ -2,6 +2,8 @@
 
 Choose challenges with your mentor. Complete **five** to finish the program: at least two Foundation, one Intermediate, one Advanced, and one Expert. The suggested time is a guide, not a deadline.
 
+For a larger, portfolio-style build after the basics, choose one of the [medium-level projects](medium/README.md). A completed medium project can count as the Intermediate challenge.
+
 Each challenge brief includes a goal, core requirements, suggested steps, a stretch goal, and a definition of done. Use the frontend path to build the user experience, the backend path to implement the API and data flow, or both where appropriate. Keep sample data fictional and credentials out of the repo.
 
 ## Foundation — build core habits

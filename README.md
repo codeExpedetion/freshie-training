@@ -18,6 +18,7 @@ Then complete **five project challenges** from [`projects/`](projects/README.md)
 - [`training/react-next/`](training/react-next/README.md) — 10-day frontend guide
 - [`training/nodejs-nestjs/`](training/nodejs-nestjs/README.md) — 10-day backend guide
 - [`projects/`](projects/README.md) — 20 progressive practice challenges
+- [`projects/medium/`](projects/medium/README.md) — longer portfolio-style projects for the next step
 - [`curriculum/README.md`](curriculum/README.md) — learner workflow and mentor review rubric
 
 ## Suggested order for a new learner
@@ -32,6 +33,7 @@ Then complete **five project challenges** from [`projects/`](projects/README.md)
 
 - Complete all 10 days in one training guide and its daily exercises.
 - Complete five project challenges: two Foundation, one Intermediate, one Advanced, and one Expert.
+- A completed project in [`projects/medium/`](projects/medium/README.md) can count as the Intermediate challenge.
 - For every challenge, provide a README with setup steps, example usage, and known limitations.
 - For at least two challenges, include automated tests for important behavior.
 - Complete a mentor review and a short final demo.
